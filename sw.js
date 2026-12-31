@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-english-tree-v1.1';
+const CACHE_NAME = 'my-english-tree-v3.0';
 const ASSETS = [
   './',
   './index.html',

@@ -1,7 +1,7 @@
 {
-  "name": "My English Tree (v1.1)",
+  "name": "My English Tree (v3.0)",
   "short_name": "English Tree",
-  "description": "3-4 साल की बच्ची के लिए 3,000 रोज़मर्रा के इंग्लिश सेंटेंसेस + मुख्य शब्द (100% ऑफलाइन ऐप)",
+  "description": "3–4, 6–8 और 8–10 साल पैक — कुल 9,000 इंग्लिश सेंटेंसेस + मुख्य शब्द + ऑडियो (100% ऑफ़लाइन ऐप)",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
