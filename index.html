@@ -10,10 +10,10 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<title>My English Tree (v3.0) — 9,000 English Sentences (3–4, 6–8, 8–10)</title>
+<title>My English Tree (v3.1) — 9,000 English Sentences (3–4, 6–8, 8–10)</title>
 <style>
 :root {
-  /* Daily Days PDF Palette */
+  /* Pack 3-4 Daily Days PDF Palette (Deep Teal + Terracotta) */
   --teal-dark: #175250;
   --teal-mid: #276e6b;
   --teal-slate: #204a52;
@@ -24,7 +24,7 @@
   --terra-mid: #d97749;
   --peach-bg: #fbe9df;
 
-  /* Situational Guide PDF Palette */
+  /* Pack 3-4 Situational Guide PDF Palette (Burgundy + Leaf Green) */
   --burg-dark: #6d2d25;
   --burg-mid: #7c3930;
   --burg-light: #894037;
@@ -35,32 +35,161 @@
   --leaf-mid: #5b8654;
   --leaf-soft: #e6f1e4;
 
-  /* Active Theme Vars (Default: Daily) */
+  /* Pack 6-8 Palette (Part 4 PDF: Deep Plum Berry + Warm Ochre Amber) */
+  --plum-dark: #592b43;
+  --plum-mid: #693650;
+  --plum-bg: #faf3f6;
+  --plum-soft: #f4e7ee;
+  --plum-border: #e2cbd7;
+  --amber-deep: #964e18;
+  --amber-dark: #b06224;
+  --amber-mid: #c97630;
+  --amber-bg: #fcf7f1;
+  --amber-soft: #fbf0e4;
+  --amber-border: #ecd3b7;
+
+  /* Pack 8-10 Palette (Part 6 PDF: Woodland Olive + Warm Terracotta) */
+  --olive-dark: #3b5228;
+  --olive-mid: #496333;
+  --olive-bg: #f8f9f4;
+  --olive-soft: #edf1e6;
+  --olive-border: #d3dec2;
+  --clay-deep: #9e4b2d;
+  --clay-dark: #b85d3b;
+  --clay-mid: #cf724d;
+  --clay-bg: #fbf5f2;
+  --clay-soft: #fbece6;
+  --clay-border: #ebd1c6;
+
+  /* Active Theme Vars (Default: Pack 3-4 Daily) */
   --primary: var(--teal-dark);
   --primary-mid: var(--teal-mid);
   --bg: var(--mint-bg);
   --surface: #ffffff;
   --soft: var(--mint-soft);
   --border: var(--mint-border);
+  --track-bg: #dfeeea;
   --kid-bg: var(--peach-bg);
   --kid-accent: var(--terra-dark);
   --kid-border: var(--terra-mid);
+  --tile-bg: var(--rose-soft);
+  --tile-border: var(--rose-border);
+  --tile-text: var(--burg-dark);
+  --tile-sub: var(--burg-light);
+  --done-badge: var(--leaf-dark);
+  --done-row: #f2fbf6;
+  --kw-pron: #173a38;
+  --kw-en: #0f2f2d;
+  --sent-en: #16302f;
   --text-main: #1b2a29;
   --text-muted: #526866;
   --shadow: 0 3px 12px rgba(23, 82, 80, 0.08);
   --radius: 16px;
 }
 
+/* Pack 3-4 Situational */
 body.theme-situational {
   --primary: var(--burg-dark);
   --primary-mid: var(--burg-mid);
   --bg: var(--cream-bg);
   --soft: var(--rose-soft);
   --border: var(--rose-border);
+  --track-bg: #eddcd7;
   --kid-bg: var(--leaf-soft);
   --kid-accent: var(--leaf-dark);
   --kid-border: var(--leaf-mid);
+  --kw-pron: #5b1f18;
+  --kw-en: #6d2d25;
+  --sent-en: #3a1f1c;
   --shadow: 0 3px 12px rgba(109, 45, 37, 0.09);
+}
+
+/* Pack 6-8 Daily (Part 4 PDF: Deep Plum Berry + Warm Ochre Amber) */
+body.pack-6-8 {
+  --primary: var(--plum-dark);
+  --primary-mid: var(--plum-mid);
+  --bg: var(--plum-bg);
+  --soft: var(--plum-soft);
+  --border: var(--plum-border);
+  --track-bg: #ebd9e3;
+  --kid-bg: var(--amber-soft);
+  --kid-accent: var(--amber-dark);
+  --kid-border: var(--amber-mid);
+  --tile-bg: var(--amber-soft);
+  --tile-border: var(--amber-border);
+  --tile-text: #8a4816;
+  --tile-sub: #a35b22;
+  --done-badge: var(--amber-dark);
+  --done-row: #fcf6ef;
+  --kw-pron: #4a1f36;
+  --kw-en: #592b43;
+  --sent-en: #3a1e2d;
+  --text-main: #2b1b24;
+  --text-muted: #69525e;
+  --shadow: 0 3px 12px rgba(89, 43, 67, 0.10);
+}
+
+/* Pack 6-8 Situational (Warm Ochre Amber + Deep Plum Berry accent) */
+body.pack-6-8.theme-situational {
+  --primary: var(--amber-dark);
+  --primary-mid: var(--amber-deep);
+  --bg: var(--amber-bg);
+  --soft: var(--amber-soft);
+  --border: var(--amber-border);
+  --track-bg: #f1dec6;
+  --kid-bg: var(--plum-soft);
+  --kid-accent: var(--plum-dark);
+  --kid-border: var(--plum-mid);
+  --done-badge: var(--plum-dark);
+  --done-row: #f7eef3;
+  --kw-pron: #7c3f12;
+  --kw-en: #964e18;
+  --sent-en: #4a2a12;
+  --shadow: 0 3px 12px rgba(176, 98, 36, 0.11);
+}
+
+/* Pack 8-10 Daily (Part 6 PDF: Woodland Olive + Warm Terracotta) */
+body.pack-8-10 {
+  --primary: var(--olive-dark);
+  --primary-mid: var(--olive-mid);
+  --bg: var(--olive-bg);
+  --soft: var(--olive-soft);
+  --border: var(--olive-border);
+  --track-bg: #e1e9d5;
+  --kid-bg: var(--clay-soft);
+  --kid-accent: var(--clay-dark);
+  --kid-border: var(--clay-mid);
+  --tile-bg: var(--clay-soft);
+  --tile-border: var(--clay-border);
+  --tile-text: #8c3f24;
+  --tile-sub: #a85132;
+  --done-badge: var(--clay-dark);
+  --done-row: #f8f3f0;
+  --kw-pron: #2c3f1d;
+  --kw-en: #3b5228;
+  --sent-en: #243418;
+  --text-main: #1f2a17;
+  --text-muted: #56634a;
+  --shadow: 0 3px 12px rgba(59, 82, 40, 0.09);
+}
+
+/* Pack 8-10 Situational (Warm Terracotta + Woodland Olive accent) */
+body.pack-8-10.theme-situational {
+  --primary: var(--clay-deep);
+  --primary-mid: var(--clay-dark);
+  --bg: var(--clay-bg);
+  --soft: var(--clay-soft);
+  --border: var(--clay-border);
+  --track-bg: #edd7ce;
+  --kid-bg: var(--olive-soft);
+  --kid-accent: var(--olive-dark);
+  --kid-border: var(--olive-mid);
+  --done-badge: var(--olive-dark);
+  --done-row: #f1f5ec;
+  --kw-pron: #7c351c;
+  --kw-en: #9e4b2d;
+  --sent-en: #4a2315;
+  --shadow: 0 3px 12px rgba(158, 75, 45, 0.10);
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -76,6 +205,7 @@ html, body {
 
 /* Header */
 .app-header {
+  transition: background 0.25s ease;
   position: sticky; top: 0; z-index: 40;
   background: linear-gradient(135deg, var(--primary), var(--primary-mid));
   color: #fff;
@@ -159,8 +289,8 @@ html, body {
 .tree-svg-wrap { width: 148px; height: 136px; margin: 0 auto 4px; }
 .stage-badge {
   display: inline-block;
-  background: var(--peach-bg); color: var(--terra-dark);
-  border: 1px solid var(--terra-mid);
+  background: var(--kid-bg); color: var(--kid-accent);
+  border: 1px solid var(--kid-border);
   font-size: 0.78rem; font-weight: 800;
   padding: 3px 12px; border-radius: 20px; margin-bottom: 8px;
 }
@@ -173,16 +303,17 @@ html, body {
 .stat-num { font-size: 1.12rem; font-weight: 800; color: var(--primary); }
 .stat-lbl { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; }
 .progress-track {
-  width: 100%; height: 11px; background: #dfeeea; border-radius: 10px; overflow: hidden; margin-top: 10px;
+  width: 100%; height: 11px; background: var(--track-bg); border-radius: 10px; overflow: hidden; margin-top: 10px;
 }
 .progress-fill {
-  height: 100%; background: linear-gradient(90deg, var(--teal-mid), var(--terra-mid));
+  height: 100%; background: linear-gradient(90deg, var(--primary-mid), var(--kid-border));
   width: 0%; border-radius: 10px; transition: width 0.4s ease;
 }
 
 /* Continue Banner */
 .continue-card {
-  background: linear-gradient(135deg, var(--teal-dark), var(--teal-mid));
+  transition: background 0.25s ease;
+  background: linear-gradient(135deg, var(--primary), var(--primary-mid));
   color: #fff; border: none; cursor: pointer;
 }
 .continue-card .tag {
@@ -193,21 +324,21 @@ html, body {
 .continue-card p { margin: 0; font-size: 0.85rem; opacity: 0.92; }
 .continue-cta {
   margin-top: 10px; display: inline-flex; align-items: center; gap: 6px;
-  background: #fff; color: var(--teal-dark); font-weight: 800; font-size: 0.88rem;
+  background: #fff; color: var(--primary); font-weight: 800; font-size: 0.88rem;
   padding: 8px 14px; border-radius: 11px;
 }
 
 /* Quick Situational Shortcuts */
 .quick-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
 .quick-tile {
-  background: var(--rose-soft); border: 1px solid var(--rose-border);
+  background: var(--tile-bg); border: 1px solid var(--tile-border);
   border-radius: 13px; padding: 10px; text-align: left; cursor: pointer;
-  display: flex; align-items: center; gap: 8px; color: var(--burg-dark);
+  display: flex; align-items: center; gap: 8px; color: var(--tile-text);
 }
 .quick-tile:active { transform: scale(0.97); }
 .quick-tile .qt-ic { font-size: 1.4rem; flex-shrink: 0; }
 .quick-tile .qt-t { font-size: 0.84rem; font-weight: 800; line-height: 1.25; }
-.quick-tile .qt-s { font-size: 0.7rem; color: var(--burg-light); }
+.quick-tile .qt-s { font-size: 0.7rem; color: var(--tile-sub); }
 
 /* Filter Pills */
 .filter-row {
@@ -247,7 +378,7 @@ html, body {
 }
 .group-row:last-child { border-bottom: none; }
 .group-row:active { background: var(--soft); }
-.group-row.done { background: #f2fbf6; }
+.group-row.done { background: var(--done-row); }
 .grp-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .grp-badge {
   min-width: 56px; text-align: center;
@@ -255,7 +386,7 @@ html, body {
   font-size: 0.74rem; font-weight: 800; padding: 5px 6px; border-radius: 9px;
   flex-shrink: 0;
 }
-.group-row.done .grp-badge { background: var(--leaf-dark); }
+.group-row.done .grp-badge { background: var(--done-badge); }
 .grp-info { min-width: 0; }
 .grp-hi { font-size: 0.9rem; font-weight: 700; color: var(--text-main); line-height: 1.25; }
 .grp-en { font-size: 0.75rem; color: var(--text-muted); margin-top: 1px; }
@@ -349,23 +480,21 @@ html, body {
   line-height: 1.3;
 }
 .kw-pron {
-  font-size: 1.34rem; font-weight: 900; color: #173a38;
+  font-size: 1.34rem; font-weight: 900; color: var(--kw-pron);
   letter-spacing: 0.2px;
 }
-body.theme-situational .kw-pron { color: #5b1f18; }
 .kw-sep { color: #b45309; font-weight: 800; font-size: 1rem; }
 .kw-mean {
   font-size: 1.02rem; font-weight: 800; color: #4a3510;
 }
 .kw-en {
   display: inline-block;
-  font-size: 1.18rem; font-weight: 900; color: #0f2f2d;
+  font-size: 1.18rem; font-weight: 900; color: var(--kw-en);
   background: #ffffff;
   border: 1.5px solid #e6a825;
   padding: 2px 10px; border-radius: 9px;
   letter-spacing: 0.3px;
 }
-body.theme-situational .kw-en { color: #6d2d25; }
 
 /* Sentence Card */
 .sent-card {
@@ -407,10 +536,10 @@ body.theme-situational .kw-en { color: #6d2d25; }
   line-height: 1.38; margin-bottom: 4px;
 }
 .sent-mean {
-  font-size: 0.94rem; color: #364746; line-height: 1.4; margin-bottom: 6px;
+  font-size: 0.94rem; color: var(--text-main); opacity: 0.88; line-height: 1.4; margin-bottom: 6px;
 }
 .sent-en {
-  font-size: 0.97rem; font-weight: 700; color: #16302f;
+  font-size: 0.97rem; font-weight: 700; color: var(--sent-en);
   background: rgba(255,255,255,0.82);
   border: 1px dashed var(--border);
   padding: 7px 10px; border-radius: 10px;
@@ -527,7 +656,7 @@ body.theme-situational .kw-en { color: #6d2d25; }
 /* Toast */
 .toast {
   position: fixed; bottom: 82px; left: 50%; transform: translateX(-50%);
-  background: #1b2a29; color: #fff; padding: 9px 16px; border-radius: 24px;
+  background: var(--text-main); color: #fff; padding: 9px 16px; border-radius: 24px;
   font-size: 0.84rem; font-weight: 700; z-index: 120;
   opacity: 0; pointer-events: none; transition: opacity 0.25s;
   max-width: 90vw; text-align: center; box-shadow: 0 4px 14px rgba(0,0,0,0.25);
@@ -571,9 +700,9 @@ body.theme-situational .kw-en { color: #6d2d25; }
   font-size: 0.68rem; font-weight: 800;
   padding: 2px 7px; border-radius: 8px; color: #fff;
 }
-.pack-chip-3-4 { background: #276e6b; }
-.pack-chip-6-8 { background: #3b5998; }
-.pack-chip-8-10 { background: #6d2d25; }
+.pack-chip-3-4 { background: #175250; }
+.pack-chip-6-8 { background: #592b43; }
+.pack-chip-8-10 { background: #3b5228; }
 .jump-btn {
   background: var(--soft); border-color: var(--border); color: var(--primary);
 }
@@ -587,7 +716,7 @@ body.theme-situational .kw-en { color: #6d2d25; }
     <div class="brand">
       <div class="brand-logo">🌳</div>
       <div>
-        <h1>My English Tree <span style="font-size:0.75rem;opacity:0.88;">v3.0</span></h1>
+        <h1>My English Tree <span style="font-size:0.75rem;opacity:0.88;">v3.1</span></h1>
         <small id="headerSub">9,000 वाक्य (तीनों पैक) • 100% ऑफलाइन</small>
       </div>
     </div>
@@ -794,7 +923,7 @@ body.theme-situational .kw-en { color: #6d2d25; }
     <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
     <div style="display:flex;flex-direction:column;gap:8px;">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-        <small style="color:var(--text-muted);" id="settingsPackInfo">My English Tree v3.0 • 9,000 वाक्य (3 पैक) • 100% Offline PWA</small>
+        <small style="color:var(--text-muted);" id="settingsPackInfo">My English Tree v3.1 • 9,000 वाक्य (3 पैक) • 100% Offline PWA</small>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
           <button class="btn btn-sm" style="background:#fff3e0;color:#e65100;" id="btnResetActivePack">↺ यह पैक रीसेट</button>
           <button class="btn btn-sm" style="background:#fdecea;color:#b71c1c;" id="btnResetProgress">🗑️ तीनों रीसेट</button>
@@ -858,6 +987,12 @@ body.theme-situational .kw-en { color: #6d2d25; }
   const PACK_META = {
     '3-4': {
       key: '3-4', icon: '👧', ageLabel: '3–4 साल', version: 'v1.1',
+      themeColorDaily: '#175250', themeColorSit: '#6d2d25',
+      tree: {
+        halo: '#e8f6f4', ground: '#5b8654', trunk: '#c7633b',
+        leaves: ['#496f45', '#5b8654', '#6ca064', '#7bb272'],
+        fruits: ['#d97749', '#f7c948'], label: '#175250'
+      },
       grade: 'Preschool / Nursery / LKG',
       promptAge: '3-4 साल की बच्ची को रोज़मर्रा की इंग्लिश सिखाने के लिए',
       firstSitCat: 19,
@@ -872,6 +1007,12 @@ body.theme-situational .kw-en { color: #6d2d25; }
     },
     '6-8': {
       key: '6-8', icon: '🎒', ageLabel: '6–8 साल', version: 'v2.0',
+      themeColorDaily: '#592b43', themeColorSit: '#b06224',
+      tree: {
+        halo: '#f4e7ee', ground: '#b06224', trunk: '#8a4816',
+        leaves: ['#592b43', '#693650', '#7c4561', '#915975'],
+        fruits: ['#c97630', '#f0b429'], label: '#592b43'
+      },
       grade: 'Grade 1–3',
       promptAge: '6-8 साल की बच्ची को स्कूल व रोज़मर्रा की साफ़ इंग्लिश सिखाने के लिए',
       firstSitCat: 22,
@@ -886,6 +1027,12 @@ body.theme-situational .kw-en { color: #6d2d25; }
     },
     '8-10': {
       key: '8-10', icon: '🚀', ageLabel: '8–10 साल', version: 'v3.0',
+      themeColorDaily: '#3b5228', themeColorSit: '#9e4b2d',
+      tree: {
+        halo: '#edf1e6', ground: '#5b7843', trunk: '#8c3f24',
+        leaves: ['#3b5228', '#496333', '#5d7b41', '#729252'],
+        fruits: ['#cf724d', '#e8b048'], label: '#3b5228'
+      },
       grade: 'Grade 3–5',
       promptAge: '8-10 साल की बच्ची को आत्मविश्वास भरी उन्नत इंग्लिश सिखाने के लिए',
       firstSitCat: 22,
@@ -1442,6 +1589,7 @@ body.theme-situational .kw-en { color: #6d2d25; }
     dailyPartFilter = 'all';
     sitPartFilter = 'all';
     saveState();
+    applyTabTheme();
     getPackData(packKey);
     updatePackStrip();
     updateSearchChips();
@@ -1450,7 +1598,7 @@ body.theme-situational .kw-en { color: #6d2d25; }
     if (currentTab === 'search') renderSearch();
     if (showMsg) {
       const m = PACK_META[packKey];
-      showToast(`${m.icon} ${m.ageLabel} पैक (${m.version}) सक्रिय — 3,000 वाक्य!`);
+      showToast(`${m.icon} ${m.ageLabel} पैक (${m.version}) सक्रिय — नई थीम लागू!`);
     }
   };
 
@@ -1486,29 +1634,30 @@ body.theme-situational .kw-en { color: #6d2d25; }
       [75,42],[105,36],[132,48],[64,66],[92,58],[122,68],
       [78,80],[110,82],[140,70],[54,82],[95,28],[125,35]
     ];
+    const tr = meta.tree;
     let fruitsSvg = '';
     for (let i = 0; i < fruitsShown; i++) {
       const [fx, fy] = fruitCoords[i];
-      const col = i % 2 === 0 ? '#d97749' : '#f7c948';
+      const col = i % 2 === 0 ? tr.fruits[0] : tr.fruits[1];
       fruitsSvg += `<circle cx="${fx}" cy="${fy}" r="5.5" fill="${col}" stroke="#fff" stroke-width="1.3"/>`;
     }
 
     document.getElementById('treeSvgWrap').innerHTML = `
       <svg viewBox="0 0 200 180" width="148" height="136" aria-hidden="true">
-        <circle cx="100" cy="85" r="74" fill="#e8f6f4"/>
-        <ellipse cx="100" cy="156" rx="70" ry="16" fill="#5b8654" opacity="0.35"/>
-        <path d="M90 156 Q94 120 93 92 L107 92 Q106 120 112 156 Z" fill="#c7633b"/>
-        <path d="M98 118 L74 96 M103 112 L126 94" stroke="#c7633b" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="100" cy="85" r="74" fill="${tr.halo}"/>
+        <ellipse cx="100" cy="156" rx="70" ry="16" fill="${tr.ground}" opacity="0.32"/>
+        <path d="M90 156 Q94 120 93 92 L107 92 Q106 120 112 156 Z" fill="${tr.trunk}"/>
+        <path d="M98 118 L74 96 M103 112 L126 94" stroke="${tr.trunk}" stroke-width="6" stroke-linecap="round"/>
         <g transform="translate(100,82) scale(${canopyScale.toFixed(2)}) translate(-100,-82)">
-          <circle cx="100" cy="58" r="34" fill="#496f45"/>
-          <circle cx="70" cy="76" r="27" fill="#5b8654"/>
-          <circle cx="130" cy="76" r="27" fill="#5b8654"/>
-          <circle cx="85" cy="64" r="26" fill="#6ca064"/>
-          <circle cx="116" cy="64" r="26" fill="#6ca064"/>
-          <circle cx="100" cy="48" r="24" fill="#7bb272"/>
+          <circle cx="100" cy="58" r="34" fill="${tr.leaves[0]}"/>
+          <circle cx="70" cy="76" r="27" fill="${tr.leaves[1]}"/>
+          <circle cx="130" cy="76" r="27" fill="${tr.leaves[1]}"/>
+          <circle cx="85" cy="64" r="26" fill="${tr.leaves[2]}"/>
+          <circle cx="116" cy="64" r="26" fill="${tr.leaves[2]}"/>
+          <circle cx="100" cy="48" r="24" fill="${tr.leaves[3]}"/>
           ${fruitsSvg}
         </g>
-        <text x="100" y="173" text-anchor="middle" font-size="11" font-weight="800" fill="#175250">${meta.ageLabel}: ${pct}% पूरा</text>
+        <text x="100" y="173" text-anchor="middle" font-size="11" font-weight="800" fill="${tr.label}">${meta.ageLabel}: ${pct}% पूरा</text>
       </svg>
     `;
 
@@ -1767,8 +1916,7 @@ ${s.en}`;
     ps.lastGroupKey = g.key;
     saveState();
 
-    document.body.classList.toggle('theme-situational', g.isSit);
-    document.querySelector('meta[name="theme-color"]').setAttribute('content', g.isSit ? '#6d2d25' : '#175250');
+    applyTheme(g.isSit);
 
     document.getElementById('readerLabel').textContent = `${meta.ageLabel} • ${g.label} • Part ${g.part} • ${g.cat_hi}`;
     document.getElementById('readerTitleHi').textContent = g.title_hi;
@@ -1940,10 +2088,18 @@ ${s.en}`;
   }
 
   // ==================== TABS & THEME ====================
+  function applyTheme(isSitMode) {
+    const pk = state.activePack;
+    document.body.classList.toggle('pack-3-4', pk === '3-4');
+    document.body.classList.toggle('pack-6-8', pk === '6-8');
+    document.body.classList.toggle('pack-8-10', pk === '8-10');
+    document.body.classList.toggle('theme-situational', !!isSitMode);
+    const meta = PACK_META[pk];
+    const tc = isSitMode ? meta.themeColorSit : meta.themeColorDaily;
+    document.querySelector('meta[name="theme-color"]').setAttribute('content', tc);
+  }
   function applyTabTheme() {
-    const isSitTab = (currentTab === 'situational');
-    document.body.classList.toggle('theme-situational', isSitTab);
-    document.querySelector('meta[name="theme-color"]').setAttribute('content', isSitTab ? '#6d2d25' : '#175250');
+    applyTheme(currentTab === 'situational');
   }
 
   window.switchTab = function(tab) {
@@ -2108,6 +2264,7 @@ ${s.en}`;
         const imported = JSON.parse(reader.result);
         state = normalizeImportedState(imported);
         saveState();
+        applyTabTheme();
         updatePackStrip();
         updateSearchChips();
         renderHome();
@@ -2168,7 +2325,8 @@ ${s.en}`;
     document.getElementById('installBanner').style.display = 'none';
   };
 
-  // Boot active pack lazily
+  // Boot active pack lazily & apply its PDF-matched theme
+  applyTabTheme();
   getPackData(state.activePack);
   updateSearchChips();
   renderHome();
