@@ -1,7 +1,7 @@
 {
-  "name": "My English Tree (v3.1)",
+  "name": "My English Tree V4.0",
   "short_name": "English Tree",
-  "description": "3–4 (Teal), 6–8 (Plum Berry) और 8–10 साल (Woodland Olive) पैक — कुल 9,000 इंग्लिश सेंटेंसेस + मुख्य शब्द + ऑडियो (100% ऑफ़लाइन ऐप)",
+  "description": "3–4 (Teal), 6–8 (Plum Berry) & 8–10 (Woodland Olive) • All 9,000 Sentences 100% in Hindi & Pure Gujarati • Offline PWA • Copy All & Gemini AI Teacher",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
